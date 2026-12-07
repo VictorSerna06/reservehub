@@ -10,7 +10,7 @@ import lombok.Setter;
 @Getter
 @Setter
 @NoArgsConstructor
-public class Service {
+public class CatalogService {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
