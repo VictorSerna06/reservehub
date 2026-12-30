@@ -4,36 +4,11 @@
 ========================================================
 */
 
--- Roles
-INSERT INTO roles(
-    role_name
+-- User Admin
+INSERT INTO users(
+    name, last_name, email, password
 ) VALUES 
-    ('ADMIN'),
-    ('CLIENT');
+    ('ADMIN', 'ReserveHub', 'admin@reservehub.com', '1234567890');
 
--- States
-INSERT INTO states(
-    state_name
-) VALUES
-    ('Active'),
-    ('Inactive');
-
--- Days
-INSERT INTO days_of_week(
-    day_name
-) VALUES 
-    ('Monday'),
-    ('Tuesday'),
-    ('Wednesday'),
-    ('Thursday'),
-    ('Friday'),
-    ('Saturday'),
-    ('Sunday');
-
--- Status
-INSERT INTO status(
-    status_name
-) VALUES 
-    ('CONFIRMED'),
-    ('CANCELLED'),
-    ('COMPLETED');
+INSERT INTO user_roles (user_id, role)
+    VALUES (1, 'ADMIN');
